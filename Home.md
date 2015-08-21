@@ -1,8 +1,9 @@
 Welcome to the Lines wiki!
 
-It all started with an Idean how to manage Lines in Windows Forms. Then the project derived into something else:
+It all started with an Idear of how to manage lines in Windows Forms. Then the project derived into something else:
 
-A Statemachine Designer. With animated little dots that run alog states folowing the rules provided. God know what es this is going to mutate into. OpenTransport Tycoon 2 perhaps. No limitations needed.
+#A Statemachine Designer
+With animated little dots that run alog states folowing the rules provided. God knows in what else this is going to mutate into. **OpenTransport Tycoon 2** perhaps. No limitations needed.
 
 Get an Idea of how far development state is right now:
 ![123](https://github.com/yms20/Lines/blob/master/http/images/2015-08-21%2017_43_26-None%20Deterministice%20Statemachine%20Builder.png?raw=true)
